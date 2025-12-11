@@ -1,0 +1,47 @@
+[19-Nov-2023 13:06:10 America/Fortaleza] PHP Warning:  include_once(../dashboard-pages/my-products.php)): Failed to open stream: No such file or directory in /home1/ezpets/petshopes/php/cadprod.php on line 4
+[19-Nov-2023 13:06:10 America/Fortaleza] PHP Warning:  include_once(): Failed opening '../dashboard-pages/my-products.php)' for inclusion (include_path='.:/opt/cpanel/ea-php82/root/usr/share/pear') in /home1/ezpets/petshopes/php/cadprod.php on line 4
+[19-Nov-2023 13:06:10 America/Sao_Paulo] PHP Warning:  move_uploaded_file(img/prod/2023.11.19-13.06.10.png): Failed to open stream: No such file or directory in /home1/ezpets/petshopes/php/cadprod.php on line 14
+[19-Nov-2023 13:06:10 America/Sao_Paulo] PHP Warning:  move_uploaded_file(): Unable to move &quot;/tmp/phpNHwHUG&quot; to &quot;img/prod/2023.11.19-13.06.10.png&quot; in /home1/ezpets/petshopes/php/cadprod.php on line 14
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined array key "idps" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 7
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined variable $telefone in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 27
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined variable $cep in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 28
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 60
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 120
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 235
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 251
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined variable $email in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 280
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined array key "email01" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 294
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined variable $telefone in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 345
+[21-Nov-2023 14:14:21 America/Fortaleza] PHP Warning:  Undefined variable $cep in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 418
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined array key "idps" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 7
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined variable $telefone in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 27
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined variable $cep in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 28
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 60
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 120
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 235
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 251
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined variable $email in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 280
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined array key "email01" in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 294
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined variable $telefone in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 345
+[21-Nov-2023 14:14:45 America/Fortaleza] PHP Warning:  Undefined variable $cep in /home1/ezpets/petshopes/dashboard-pages/profile-config.php on line 418
+[28-Nov-2023 13:50:38 America/Fortaleza] PHP Warning:  Undefined array key "idps" in /home1/ezpets/teste.ezpets.com.br/dashboard-pages/my-products.php on line 4
+[28-Nov-2023 13:50:38 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/teste.ezpets.com.br/dashboard-pages/my-products.php on line 44
+[28-Nov-2023 13:50:38 America/Fortaleza] PHP Warning:  Undefined array key "name" in /home1/ezpets/teste.ezpets.com.br/dashboard-pages/my-products.php on line 104
+[28-Nov-2023 13:50:38 America/Sao_Paulo] PHP Warning:  Undefined array key "idps" in /home1/ezpets/teste.ezpets.com.br/php/cadprod.php on line 21
+[28-Nov-2023 14:06:11 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 26
+[28-Nov-2023 14:06:11 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 51
+[28-Nov-2023 14:08:13 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 26
+[28-Nov-2023 14:08:13 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 49
+[28-Nov-2023 14:10:48 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 26
+[28-Nov-2023 14:10:48 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 49
+[28-Nov-2023 14:20:15 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 21
+[28-Nov-2023 14:21:00 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 21
+[28-Nov-2023 14:22:51 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 21
+[28-Nov-2023 14:22:51 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 48
+[28-Nov-2023 14:26:04 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 21
+[28-Nov-2023 14:26:12 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 21
+[28-Nov-2023 14:26:12 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 48
+[28-Nov-2023 14:26:51 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 21
+[28-Nov-2023 14:26:51 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 48
+[28-Nov-2023 14:27:05 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 21
+[28-Nov-2023 14:27:05 America/Sao_Paulo] PHP Warning:  Undefined variable $idpdc in /home1/ezpets/teste.ezpets.com.br/php/updprod.php on line 48
